@@ -81,7 +81,7 @@
   "author": "Nikita Krivoshei",
   "license": "MIT",
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
+    "@playwright/test": "^1.65.1",
     "concurrently": "^10.0.7"
   }
 }
